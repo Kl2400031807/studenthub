@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "Build a profile card",
+    "course": "React Fundamentals",
+    "prompt": "Build a profile card. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "2",
+    "title": "Add a counter",
+    "course": "React Fundamentals",
+    "prompt": "Add a counter. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "3",
+    "title": "Create nested routes",
+    "course": "React Fundamentals",
+    "prompt": "Create nested routes. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "4",
+    "title": "Fetch a user list",
+    "course": "JavaScript Advanced",
+    "prompt": "Fetch a user list. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "5",
+    "title": "Write a debounce hook",
+    "course": "JavaScript Advanced",
+    "prompt": "Write a debounce hook. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "6",
+    "title": "Handle a failed request",
+    "course": "JavaScript Advanced",
+    "prompt": "Handle a failed request. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "7",
+    "title": "Build a responsive grid",
+    "course": "CSS Mastery",
+    "prompt": "Build a responsive grid. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "8",
+    "title": "Style a navigation bar",
+    "course": "CSS Mastery",
+    "prompt": "Style a navigation bar. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "9",
+    "title": "Design a focus indicator",
+    "course": "CSS Mastery",
+    "prompt": "Design a focus indicator. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "10",
+    "title": "Label a form",
+    "course": "Web Accessibility",
+    "prompt": "Label a form. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "11",
+    "title": "Audit keyboard navigation",
+    "course": "Web Accessibility",
+    "prompt": "Audit keyboard navigation. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "12",
+    "title": "Check text contrast",
+    "course": "Web Accessibility",
+    "prompt": "Check text contrast. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "13",
+    "title": "Create a branch",
+    "course": "Version Control",
+    "prompt": "Create a branch. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "14",
+    "title": "Resolve a merge conflict",
+    "course": "Version Control",
+    "prompt": "Resolve a merge conflict. Share your solution or project link and explain how you tested it."
+  },
+  {
+    "id": "15",
+    "title": "Review a pull request",
+    "course": "Version Control",
+    "prompt": "Review a pull request. Share your solution or project link and explain how you tested it."
+  }
+]

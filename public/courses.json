@@ -1,0 +1,52 @@
+[
+  {
+    "id": "101",
+    "title": "React Fundamentals",
+    "instructor": "Ms. Patel",
+    "topics": [
+      "Build a profile card",
+      "Add a counter",
+      "Create nested routes"
+    ]
+  },
+  {
+    "id": "102",
+    "title": "JavaScript Advanced",
+    "instructor": "Mr. Khan",
+    "topics": [
+      "Fetch a user list",
+      "Write a debounce hook",
+      "Handle a failed request"
+    ]
+  },
+  {
+    "id": "103",
+    "title": "CSS Mastery",
+    "instructor": "Ms. Lee",
+    "topics": [
+      "Build a responsive grid",
+      "Style a navigation bar",
+      "Design a focus indicator"
+    ]
+  },
+  {
+    "id": "104",
+    "title": "Web Accessibility",
+    "instructor": "Mr. Roy",
+    "topics": [
+      "Label a form",
+      "Audit keyboard navigation",
+      "Check text contrast"
+    ]
+  },
+  {
+    "id": "105",
+    "title": "Version Control",
+    "instructor": "Ms. Ali",
+    "topics": [
+      "Create a branch",
+      "Resolve a merge conflict",
+      "Review a pull request"
+    ]
+  }
+]
